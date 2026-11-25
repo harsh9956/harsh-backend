@@ -18,6 +18,12 @@ app.use(express.urlencoded({
 
 app.use(express.static("public"))
 app.use(cookieParser())
- 
+ //routes import
+ import userRouter from './routes/user.routes.js'
 
-export default app;
+
+ //routes declaration
+
+ app.use("/api/v1/users",userRouter)
+
+export  default app;
